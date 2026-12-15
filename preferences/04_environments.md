@@ -36,5 +36,8 @@ dependencies:
 - Use `pip:` (inside the same yaml) only for packages that don't exist on conda.
 - To freeze the exact state of an important run, export it if the user asks: `mamba env export > envs/<name>.lock.yaml`.
 
+## Shared plotting env
+`envs/plotting.yaml` in the claude-comp-bio repo defines one `plotting` env (R + ggplot2) for every project. Create it once per machine. Plot scripts run in it with `mamba run -n plotting Rscript ...`. Add a package to it only if the user agrees.
+
 ## Tools not on conda
 Put the binary or repo in the workflow's `bin/` and point to it from the Snakefile header with `workflow.basedir` (`HAP_IBD = f"{workflow.basedir}/bin/hap-ibd.jar"`, see 03_snakemake_style.md point 0). Record in `bin/README.md` where each one came from, its version, and the download date.

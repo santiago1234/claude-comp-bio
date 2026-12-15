@@ -11,3 +11,11 @@ Not imported into CLAUDE.md (to save context). Read it when you need the rationa
 | Schnell S (2015). *Ten Simple Rules for a Computational Biologist's Laboratory Notebook.* PLoS Comput Biol 11(9):e1004385 · [doi:10.1371/journal.pcbi.1004385](https://doi.org/10.1371/journal.pcbi.1004385) | Dated entries covering what, why, and where the results are, failures included. |
 | Mölder F et al. (2021). *Sustainable Data Analysis with Snakemake.* F1000Research 10:33 · [doi:10.12688/f1000research.29032.2](https://doi.org/10.12688/f1000research.29032.2) | Standard `workflow/` + `config/` layout, per-rule environments, `module` to reuse workflows. |
 | Ziemann M et al. (2023). *The Five Pillars of Computational Reproducibility.* Brief Bioinform 24(4):bbad375 · [doi:10.1093/bib/bbad375](https://doi.org/10.1093/bib/bbad375) | Literate programming, version control, environments or containers, data sharing, documentation. |
+
+## Plotting (10_plotting.md)
+
+| Book | Key idea we adopt |
+|---|---|
+| Tufte ER (2001). *The Visual Display of Quantitative Information*, 2nd ed. Graphics Press. | Show the data. Maximize the data-ink ratio, no chartjunk, graphical integrity (lie factor), range frames, small multiples. |
+| Tufte ER (1990). *Envisioning Information.* Graphics Press. | Micro/macro readings, layering and separation, the 1 + 1 = 3 effect, color to label and measure. |
+| Tufte ER (2006). *Beautiful Evidence.* Graphics Press. | Principles of analytical design: show comparisons, integrate words and numbers with the plot, document the sources. Sparklines. |

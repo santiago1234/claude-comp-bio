@@ -1,0 +1,16 @@
+# Shared env for figures: R + ggplot2, used on every project.
+# Create once per machine:  mamba env create -f envs/plotting.yaml
+# See preferences/10_plotting.md.
+name: plotting
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.6
+  - r-ggplot2=4.0
+  - r-tidyverse      # readr, dplyr, tidyr for the data before the plot
+  - r-optparse       # CLI arguments for plot scripts
+  - r-ggthemes       # theme_tufte(), geom_rangeframe()
+  - r-ggrepel        # direct labels that do not overlap
+  - r-patchwork      # small multiples of different plots in one figure
+  - r-scales         # axis labels (comma, percent, log)

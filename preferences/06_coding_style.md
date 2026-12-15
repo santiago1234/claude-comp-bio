@@ -15,7 +15,7 @@ Scripts are CLIs called from Snakemake `shell:` (see 03_snakemake_style.md, poin
 - Add light type hints on function signatures: `def load_bed(path: Path) -> pd.DataFrame:`.
 - Give every function a short docstring with Parameters and Returns.
 - Use `pathlib.Path` for paths and `pandas` for tables.
-- Plot with `matplotlib`. Save with `fig.savefig(args.out)`; never call `plt.show()` in a script.
+- If a Python script must plot (see 10_plotting.md), use `matplotlib`. Save with `fig.savefig(args.out)`; never call `plt.show()` in a script.
 
 ```python
 """Compute global ancestry proportions from gnomix BED files."""
@@ -48,7 +48,7 @@ if __name__ == "__main__":
 ```
 
 ## R
-Use R only for statistics or Bioconductor, when really needed (it means installing R in the env). Plots default to matplotlib; use ggplot2 only if the user asks.
+Use R for figures (ggplot2, see 10_plotting.md), and for statistics or Bioconductor when really needed.
 - Follow the tidyverse style guide. Use tidyverse for data wrangling.
 - Use the native pipe `|>`, not `%>%`.
 - Parse the CLI with `optparse`, using named arguments (`--input`, `--out`).

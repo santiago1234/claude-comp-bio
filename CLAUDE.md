@@ -11,9 +11,9 @@ Personal preferences for computational biology projects. They apply to every pro
 - **Start with the simplest experiment.** Run the minimal design that answers the question. Add runs, pilots, or bootstraps only if the results need them.
 
 ## Baseline
-- Languages: Python for pipelines, scripts, and plots; R only for statistics or Bioconductor, when really needed.
+- Languages: Python for pipelines and scripts; R for figures (ggplot2), and for statistics or Bioconductor when really needed.
 - Workflow manager: Snakemake. Package manager: mamba (not conda), with conda-forge + bioconda.
-- Plotting: matplotlib by default, so envs don't need R installed. Use R with ggplot2 only if the user asks.
+- Plotting: R with ggplot2, in the shared `plotting` env, following Tufte (see 10_plotting.md).
 - Compute: develop and test on a macOS laptop, run heavy jobs on an HPC cluster with SLURM.
 - Write code, comments, file names, and docs in English.
 
@@ -29,3 +29,4 @@ To start a project, copy the `template/` folder that sits next to this CLAUDE.md
 @preferences/07_reproducibility.md
 @preferences/08_agent_rules.md
 @preferences/09_writing_style.md
+@preferences/10_plotting.md

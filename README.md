@@ -10,7 +10,8 @@ My preferences for agentic bioinformatics with Claude Code. This comes from my y
 ## Contents
 
 - `CLAUDE.md`: entry point; imports everything in `preferences/`.
-- `preferences/`: layout, naming, Snakemake style, environments, compute, coding style, reproducibility, agent rules, writing style.
+- `preferences/`: layout, naming, Snakemake style, environments, compute, coding style, reproducibility, agent rules, writing style, plotting.
+- `envs/plotting.yaml`: shared env for figures (R + ggplot2). Create it once per machine: `mamba env create -f envs/plotting.yaml`.
 - `template/`: project skeleton to copy when starting a new project.
 - `references/papers.md`: papers behind these choices, with links.
 - `references/reading_list.md`: books and articles to read, to improve this guide.
